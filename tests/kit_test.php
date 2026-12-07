@@ -16,6 +16,7 @@
 
 namespace local_rplkit;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(kit::class)]
 /**
  * Tests for the kit assembler (file names and ZIP bundle).
  *
@@ -25,7 +26,6 @@ namespace local_rplkit;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\kit
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(kit::class)]
 final class kit_test extends \advanced_testcase {
     /**
      * The ZIP contains the three outputs and a README, with content identical to the single files.

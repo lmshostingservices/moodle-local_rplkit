@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_rplkit';
-$plugin->version   = 2026101403;
-$plugin->release   = '0.6.1';
+$plugin->version   = 2026120700;
+$plugin->release   = '0.6.2';
 $plugin->requires  = 2022112800; // Moodle 4.1. Tested on 4.4 - 5.3.
 $plugin->supported = [404, 503]; // Tested range.
 $plugin->maturity  = MATURITY_BETA;

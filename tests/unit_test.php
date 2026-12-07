@@ -16,6 +16,7 @@
 
 namespace local_rplkit;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(unit::class)]
 /**
  * Tests for the unit parser / normaliser.
  *
@@ -25,7 +26,6 @@ namespace local_rplkit;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\unit
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(unit::class)]
 final class unit_test extends \basic_testcase {
     /**
      * Mixed string / array items are normalised and blanks dropped.

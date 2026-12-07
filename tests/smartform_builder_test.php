@@ -16,6 +16,7 @@
 
 namespace local_rplkit;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(smartform_builder::class)]
 /**
  * Tests for output #2 (SmartForm observation checklist).
  *
@@ -25,7 +26,6 @@ namespace local_rplkit;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\smartform_builder
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(smartform_builder::class)]
 final class smartform_builder_test extends \basic_testcase {
     /**
      * Valid JSON, expected top-level keys, unique ids, one matrix row per non-blank PC.

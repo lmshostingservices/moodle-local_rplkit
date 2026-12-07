@@ -16,6 +16,7 @@
 
 namespace local_rplkit;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(assignment_benchmarks_builder::class)]
 /**
  * Tests for output #3 (Assignment Benchmarks criteria).
  *
@@ -25,7 +26,6 @@ namespace local_rplkit;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\assignment_benchmarks_builder
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(assignment_benchmarks_builder::class)]
 final class assignment_benchmarks_builder_test extends \basic_testcase {
     /**
      * One group per element in numeric order, one item per PC, plus the PE group.

@@ -1,7 +1,15 @@
 # RPL Kit (local_rplkit)
 
+## Summary
+
 RPL Kit is a Moodle local plugin that generates Recognition of Prior Learning (RPL) assessment
 tools for a unit of competency, mapped to the 2025 Standards for RTOs and the ASQA practice guides.
+
+## Description
+
+A teacher or administrator enters a unit of competency (or fetches it from training.gov.au) and
+RPL Kit produces three ready-to-use evidence tools: theory questions for the question bank, an
+observation checklist for SmartForm, and skill-demonstration criteria for Assignment Benchmarks.
 
 ## What it does
 

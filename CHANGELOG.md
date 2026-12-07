@@ -1,5 +1,11 @@
 # Changelog - RPL Kit
 
+## [v0.6.2] - 2026-12-07
+
+### Changed
+- Code-quality release: passes Moodle's plugin checks (coding style, documentation comments,
+  stylesheet). No changes to features or settings.
+
 ## [v0.6.1] - 2026-10-14
 
 ### Changed

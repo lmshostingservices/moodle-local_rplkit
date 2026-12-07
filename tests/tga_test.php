@@ -16,6 +16,7 @@
 
 namespace local_rplkit;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(tga::class)]
 /**
  * Tests for fetching units from training.gov.au through Assignment Benchmarks.
  *
@@ -25,7 +26,6 @@ namespace local_rplkit;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\tga
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(tga::class)]
 final class tga_test extends \advanced_testcase {
     /**
      * A Benchmarks-format result (as returned by training_component::get_unit()).

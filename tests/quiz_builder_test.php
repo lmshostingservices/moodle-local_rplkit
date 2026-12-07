@@ -23,6 +23,7 @@ require_once($CFG->libdir . '/questionlib.php');
 require_once($CFG->dirroot . '/question/format.php');
 require_once($CFG->dirroot . '/question/format/xml/format.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(quiz_builder::class)]
 /**
  * Tests for output #1, including a real import into a question bank.
  *
@@ -32,7 +33,6 @@ require_once($CFG->dirroot . '/question/format/xml/format.php');
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\quiz_builder
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(quiz_builder::class)]
 final class quiz_builder_test extends \advanced_testcase {
     /**
      * The XML is well formed with one essay question per Knowledge Evidence point.

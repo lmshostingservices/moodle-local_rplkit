@@ -23,6 +23,7 @@ require_once($CFG->dirroot . '/grade/grading/lib.php');
 require_once($CFG->dirroot . '/mod/assign/locallib.php');
 require_once($CFG->libdir . '/gradelib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(benchmarks::class)]
 /**
  * Tests for the Assignment Benchmarks link (needs gradingform_benchmarks installed).
  *
@@ -32,7 +33,6 @@ require_once($CFG->libdir . '/gradelib.php');
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_rplkit\benchmarks
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(benchmarks::class)]
 final class benchmarks_test extends \advanced_testcase {
     /**
      * Skip when gradingform_benchmarks is not installed.
